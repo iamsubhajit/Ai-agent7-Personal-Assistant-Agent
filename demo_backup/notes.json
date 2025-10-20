@@ -1,0 +1,64 @@
+[
+  {
+    "id": "e73df7eb-3178-4f52-becc-7ea1835a21d9",
+    "content": "Team meeting discussed the new project timeline. We need to accelerate the development phase by 2 weeks.",
+    "summary": null,
+    "tags": [],
+    "action_items": [],
+    "created_at": "2025-10-11 11:08:29.832064",
+    "updated_at": "2025-10-11 11:08:29.832078",
+    "related_task_ids": []
+  },
+  {
+    "id": "600a8bbc-be1f-4c3a-9664-f8c994f89f8b",
+    "content": "Team meeting discussed the new project timeline. We need to accelerate development by 2 weeks. Action items: 1) Review sprint capacity 2) Identify bottlenecks 3) Schedule follow-up meeting",
+    "summary": null,
+    "tags": [],
+    "action_items": [],
+    "created_at": "2025-10-11 11:17:56.940598",
+    "updated_at": "2025-10-11 11:17:56.940599",
+    "related_task_ids": []
+  },
+  {
+    "id": "70e3c3bc-c9b6-4f04-b0d3-a245c73a3529",
+    "content": "Client feedback on prototype was positive. They love the new features and want to move forward. However, they requested UI changes. Need to prioritize these changes and update timeline.",
+    "summary": null,
+    "tags": [],
+    "action_items": [],
+    "created_at": "2025-10-11 11:18:04.864708",
+    "updated_at": "2025-10-11 11:18:04.864710",
+    "related_task_ids": []
+  },
+  {
+    "id": "c22db077-4dbc-4f9a-964a-614c8d7a83e9",
+    "content": "Final test note with action items: 1) Complete testing 2) Document results 3) Prepare demo",
+    "summary": "",
+    "tags": [],
+    "action_items": [
+      "Complete testing 2) Document results 3) Prepare demo"
+    ],
+    "created_at": "2025-10-11 11:22:11.885168",
+    "updated_at": "2025-10-11 11:22:11.885571",
+    "related_task_ids": []
+  },
+  {
+    "id": "f0326f21-67fd-4698-befa-4ea84d667cbf",
+    "content": "Team meeting discussed the new project timeline. We need to accelerate development by 2 weeks. Action items: 1) Review sprint capacity 2) Identify bottlenecks 3) Schedule follow-up meeting with stakeholders",
+    "summary": "",
+    "tags": [],
+    "action_items": [],
+    "created_at": "2025-10-11 11:29:25.406926",
+    "updated_at": "2025-10-11 11:29:27.188168",
+    "related_task_ids": []
+  },
+  {
+    "id": "a3a274f7-2b63-421d-b981-223056b59920",
+    "content": "Team meeting discussed design sprint for next week",
+    "summary": "",
+    "tags": [],
+    "action_items": [],
+    "created_at": "2025-10-11 11:46:25.276539",
+    "updated_at": "2025-10-11 11:46:26.550846",
+    "related_task_ids": []
+  }
+]
